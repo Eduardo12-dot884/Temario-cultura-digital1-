@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b3f">
+  <meta name="description" content="Aplicación de estudio basada en el material de las Unidades 6, 7 y 8 de Cultura Digital I.">
+  <title>AulaQuest | Estudio inteligente</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" data-action="home" aria-label="AulaQuest, inicio">
+        <span class="brand-mark">AQ</span>
+        <span><strong>AulaQuest</strong><small>Tu espacio de estudio</small></span>
+      </a>
+      <div class="sidebar-label">MENÚ</div>
+      <nav class="main-nav">
+        <button class="nav-item active" data-action="home"><span class="nav-icon">⌂</span>Inicio</button>
+        <button class="nav-item" data-action="all-topics"><span class="nav-icon">▤</span>Temario</button>
+        <button class="nav-item" data-action="stats"><span class="nav-icon">▥</span>Mi progreso</button>
+      </nav>
+      <div class="sidebar-label unit-label">UNIDADES</div>
+      <nav id="unit-nav" class="unit-nav"></nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note"><span class="note-icon">✦</span><div><strong>Aprende a tu ritmo</strong><small>Tu avance queda guardado en este navegador.</small></div></div>
+        <button class="nav-item" data-action="toggle-theme"><span class="nav-icon">◐</span><span id="theme-label">Modo oscuro</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-brand" data-action="home" aria-label="Ir al inicio"><span class="brand-mark">AQ</span><strong>AulaQuest</strong></button>
+        <div class="breadcrumb" id="breadcrumb">Tu espacio de estudio</div>
+        <div class="top-actions">
+          <div class="mobile-actions"><button class="mobile-nav-button" data-action="all-topics">Temario</button><button class="mobile-nav-button" data-action="stats">Progreso</button></div>
+          <span class="save-indicator"><i></i> Progreso guardado</span>
+          <button class="icon-button" data-action="toggle-theme" aria-label="Cambiar tema" title="Cambiar tema">◐</button>
+        </div>
+      </header>
+      <section id="app" class="content" aria-live="polite"></section>
+      <footer class="footer"><span>Material de estudio elaborado exclusivamente a partir del PDF adjunto.</span><span>CECYTEG · Cultura Digital I</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
